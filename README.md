@@ -11,6 +11,16 @@ bundle exec jekyll serve         # http://localhost:4000
 
 Requires Ruby 3.x. On macOS, install with `brew install ruby` (system Ruby 2.6 is too old for Jekyll 4).
 
+With Homebrew Ruby on Apple Silicon Macs, run `export PATH="/opt/homebrew/opt/ruby/bin:$PATH"` in each new terminal session before running Bundler. It lasts for that terminal session; reopening the website does not require another export.
+
+To make this permanent for zsh, add the following line to `~/.zshrc`:
+
+```bash
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
+```
+
+Then run `source ~/.zshrc` once, or open a new terminal. After that, start the local preview from this directory with just `bundle exec jekyll serve`.
+
 ## Architecture (current)
 
 The site uses Jekyll layouts and includes so the navbar, sidebar, and footer aren't duplicated across pages:
@@ -104,16 +114,14 @@ The site uses Argonne National Laboratory colors by default. To change the color
 
 ## Local Development
 
-To preview the site locally:
+Preview through Jekyll so layouts, includes, and stylesheet links are generated:
 
-1. Simply open `index.html` in your web browser, or
-2. Use a local server (recommended):
-   ```bash
-   # Python 3
-   python -m http.server 8000
+```bash
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH" # macOS with Homebrew Ruby
+bundle exec jekyll serve
+```
 
-   # Then visit http://localhost:8000
-   ```
+Visit http://localhost:4000. Opening source HTML directly or using Python/Live Server on the repository skips Jekyll and displays unstyled content with raw front matter.
 
 ## GitHub Pages Deployment
 

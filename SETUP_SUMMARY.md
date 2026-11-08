@@ -71,11 +71,16 @@ Your academic website has been created with Bootstrap 5! Here's what you have:
 
 ### Testing Locally
 
-Open `index.html` in a web browser, or run:
+The site now uses Jekyll. Build and serve it locally with:
 ```bash
-python -m http.server 8000
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH" # macOS with Homebrew Ruby
+bundle exec jekyll serve
 ```
-Then visit: http://localhost:8000
+Then visit: http://localhost:4000
+
+The `export` is needed once per new terminal session, not each time you open the website. To make it permanent for zsh, add `export PATH="/opt/homebrew/opt/ruby/bin:$PATH"` to `~/.zshrc`, then run `source ~/.zshrc` once or open a new terminal. Future sessions can run `bundle exec jekyll serve` directly from this directory.
+
+Opening the source `index.html` directly or serving the repository with Python/Live Server skips Jekyll processing, so layouts and styles will be missing. See README.md for the current architecture; the remaining setup notes below describe the original template.
 
 ### Deploy to GitHub Pages
 

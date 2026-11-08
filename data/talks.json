@@ -1,6 +1,14 @@
 {
   "talks": [
     {
+      "title": "Off The Grid: Efficient Trajectory Discovery with Adaptive Batch Sampling",
+      "venue": "DMDU Annual Meeting",
+      "date": "2026-11-10",
+      "talk_type": "Conference talk",
+      "location": "Baton Rouge, LA",
+      "slides_url": "https://fadikar.com/DMDU-2026-slides/"
+    },
+    {
       "title": "Efficient Trajectory Discovery With Adaptive Batch Sampling",
       "venue": "CISNET Bladder Cancer Meeting",
       "date": "2026-05-18",
