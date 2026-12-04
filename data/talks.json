@@ -1,6 +1,14 @@
 {
   "talks": [
     {
+      "title": "Uncertainty Aware Decision Support with Computationally Expensive Simulation Models",
+      "venue": "Winter Simulation Conference 2026",
+      "date": "2026-12-07",
+      "talk_type": "Conference talk",
+      "location": "Glasgow, UK",
+      "slides_url": "https://fadikar.com/WSC26-DDUADS-slides/"
+    },
+    {
       "title": "Off The Grid: Efficient Trajectory Discovery with Adaptive Batch Sampling",
       "venue": "DMDU Annual Meeting",
       "date": "2026-11-10",
